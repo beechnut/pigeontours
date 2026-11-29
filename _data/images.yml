@@ -54,3 +54,9 @@ london-pigeons-bird-guide:
 london-walking-ledge:
   src: /assets/images/london/sean-zeng-ksah25PRU8Q-unsplash.jpg
   credit: Photo by <a href="https://unsplash.com/@saziky?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Sean Zeng</a> on <a href="https://unsplash.com/photos/a-pigeon-sitting-on-the-edge-of-a-bridge-ksah25PRU8Q?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+gift-standard:
+  src: /assets/images/gift/standard.jpg
+gift-wintry:
+  src: /assets/images/gift/wintry.jpg
+gift-sunburst:
+  src: /assets/images/gift/sunburst.jpg
