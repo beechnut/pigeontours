@@ -1,6 +1,6 @@
 ---
 title: Gift cards
-permalink: /gift
+permalink: /gift/
 ---
 
 <div class="container" markdown="1">
